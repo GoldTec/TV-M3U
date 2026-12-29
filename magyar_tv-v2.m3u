@@ -93,8 +93,8 @@ http://88.212.7.14/live/test_story_4_atk_1200/playlist.m3u8
 http://88.212.7.14/live/test_tv_4_hun_atk_1200/playlist.m3u8
 #EXTINF:-1 tvg-id="Galaxy4.hu" tvg-name="Galaxy4" tvg-logo="https://www.tvmustra.hu/logok/csatikon/galaxy4.gif" group-title="Magyar TV",Galaxy4
 https://budapest-cache-1.antik.sk/live/test_galaxy_4_atk_1200/playlist.m3u8
-#EXTINF:-1 tvg-id="MAX4.hu" tvg-name="MAX4" tvg-logo="https://www.tvmustra.hu/logok/csatikon/max4.gif" group-title="Magyar TV",MAX4 (tartalék 141.94)
-http://141.94.193.53/MAX4_HD/index.m3u8
+#EXTINF:-1 tvg-id="MAX4.hu" tvg-name="MAX4" tvg-logo="https://www.tvmustra.hu/logok/csatikon/max4.gif" group-title="Magyar TV",MAX4
+https://cdn.mediaklikk.org:2082/max4_2ITMxETMxkjM.m3u8
 #EXTINF:-1 tvg-id="IzauraTV.hu" tvg-name="Izaura TV" tvg-logo="https://i.imgur.com/p9YFnpw.png" group-title="Magyar TV",Izaura TV
 http://88.212.7.14/live/izaura/index.m3u8
 #EXTINF:-1 tvg-id="JockyTV.hu" tvg-name="Jocky TV" tvg-logo="https://i.imgur.com/wLawFVP.png" group-title="Magyar TV",Jocky TV
@@ -125,6 +125,8 @@ http://88.212.7.14/live/esp1_hun/index.m3u8
 http://88.212.7.14/live/esp2_hun/index.m3u8
 #EXTINF:-1 tvg-id="TheFishingHuntingChannel.hu" tvg-name="The Fishing & Hunting Channel" tvg-logo="https://i.imgur.com/KcTTnUA.png" group-title="Magyar TV",The Fishing & Hunting Channel HD
 http://88.212.7.14/live/fishing_hun/index.m3u8
+#EXTINF:-1 tvg-id="BunyoTV.hu" tvg-name="BunyoTV" group-title="Magyar TV",BunyoTV
+https://iptv02.eurocable.co.hu:15400/ECS-BUNYOTVFTA/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="Spektrum.hu" tvg-name="Spektrum" tvg-logo="https://i.imgur.com/GmFRQ82.png" group-title="Magyar TV",Spektrum
 http://88.212.7.14/live/spektrum_hun/index.m3u8
 #EXTINF:-1 tvg-id="SpektrumHome.hu" tvg-name="Spektrum Home" tvg-logo="https://i.imgur.com/VaVi65F.png" group-title="Magyar TV",Spektrum Home
@@ -189,6 +191,8 @@ http://88.212.7.14/live/music_plus/index.m3u8
 https://oxygenmusic.hu:2443/hls/oxygenmusic.m3u8
 #EXTINF:-1 tvg-id="DanceTV.hu" tvg-name="Dance TV" group-title="Magyar TV",Dance TV
 https://m1b2.worldcast.tv/dancetelevisionone/2/dancetelevisionone.m3u8
+#EXTINF:-1 tvg-id="Classics.hu" tvg-name="Classics" group-title="Magyar TV",Classics
+https://s01.diazol.hu:9152/live.m3u8
 #EXTINF:-1 tvg-id="DikhTV.hu" tvg-name="Dikh TV" tvg-logo="https://i.imgur.com/aAcORTL.png" group-title="Magyar TV",Dikh TV
 http://88.212.7.14/live/dikh/index.m3u8
 #EXTINF:-1 tvg-id="BonumTV.hu" tvg-name="EWTN/Bonum TV" tvg-logo="https://katolikus.tv/wp-content/themes/bonum/img/ewtn-badge.jpg" group-title="Magyar TV",EWTN/Bonum TV
@@ -217,6 +221,8 @@ https://stream.iptvservice.eu/hls/balatontv.m3u8
 https://stream.streaming4u.hu/BerenteTV/index.m3u8
 #EXTINF:-1 tvg-id="BudapestEuropaTelevizio.hu" tvg-logo="https://i.imgur.com/CqqWtzo.png" group-title="Helyi TV-k",Budapest Európa TV
 https://cloudfront44.lexanetwork.com:1344/freerelay/bpetv.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="CegledTV.hu" group-title="Helyi TV-k",Ceglédi TV
+https://cloudfront44.lexanetwork.com:1344/relay01/HDE031.sdp/chunks.m3u8
 #EXTINF:-1 tvg-id="CityTV.hu" tvg-logo="https://i.imgur.com/u0AKhzj.png" group-title="Helyi TV-k",City TV
 https://citytv.hu/playlist.m3u8
 #EXTINF:-1 tvg-id="CsurgoTV.hu" tvg-logo="https://i.imgur.com/vVOEYuj.png" group-title="Helyi TV-k",Csurgó TV
